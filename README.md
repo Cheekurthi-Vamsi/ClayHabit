@@ -35,6 +35,23 @@ On your Android phone and on the web, encrypted, and kept in your own Google Dri
 - **Draw · Table · Font** buttons at the bottom of every note, and *Drawing* and *Table* in the Notes **+** menu.
 - A cleaner app icon.
 
+## Coming in the next version
+
+These are built and will be in the next Android release. The download above is still 1.0.2.
+
+- **21 home screen widgets:** four each for tasks, notes, fitness, storage and money, and one with everything. Tick a task or add water without opening the app.
+- **Updates inside the app:** tap Download, watch the progress, and confirm on Android's own install screen. Every file is checked first.
+- **Fitness:** steps and workouts, routines with a rest timer, water, weight, sleep and goals.
+- **Storage:** what fills your phone, mobile data by day and app, and files encrypted before they go to your own Drive.
+- **Focus profiles** that hold distracting apps during a session, and an estimated count of the Reels and Shorts you watch, with daily limits.
+- **An assistant** that works with your own OpenAI, Claude or Gemini key, and asks before it changes anything.
+- **Reading:** a library with covers, progress, reading time and bookmarks.
+- **A new look** for Home, Insights, Profile and the note editor.
+
+| Widgets, light | Widgets, dark |
+| :---: | :---: |
+| <img src="screenshots/android/widgets-light.jpg" alt="The 21 ClayHabbit widgets with sample data, light theme" /> | <img src="screenshots/android/widgets-dark.jpg" alt="The 21 ClayHabbit widgets with sample data, dark theme" /> |
+
 ## Try it
 
 | | |
@@ -42,7 +59,7 @@ On your Android phone and on the web, encrypted, and kept in your own Google Dri
 | **Web app** | Open https://clay-habbit.vercel.app in any modern browser and sign in with Google. |
 | **Android** | Download the latest [**ClayHabbit.apk**](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases/latest/download/ClayHabbit.apk), open it on your phone (Android 7.0+) and allow your browser to install apps. Step-by-step guide: https://clay-habbit.vercel.app/download |
 | **Updating** | Install the new APK over the old one: your data stays. The app tells you when a new version is out (Settings → About → Check for updates). |
-| **Verify** | Each [release](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases) lists the APK's SHA-256. Every version is signed with the same ClayHabbit release key (certificate SHA-1 `FA:22:5F:0F:D4:4D:47:90:BF:92:9E:09:23:A7:C7:C5:38:0B:F1:E1`). |
+| **Verify** | Each [release](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases) lists the APK's SHA-256. Versions 1.0.1 and 1.0.2 are signed with the ClayHabbit release key (certificate SHA-1 `FA:22:5F:0F:D4:4D:47:90:BF:92:9E:09:23:A7:C7:C5:38:0B:F1:E1`). |
 
 ## Screenshots
 
@@ -78,7 +95,7 @@ On your Android phone and on the web, encrypted, and kept in your own Google Dri
 | :---: | :---: |
 | <img src="screenshots/web/download.png" alt="Download page with install steps" /> | <img src="screenshots/web/landing-cta.png" alt="Start with one small step" /> |
 
-## What's inside
+## What's inside 1.0.2
 
 | | |
 | --- | --- |
@@ -98,7 +115,7 @@ On your Android phone and on the web, encrypted, and kept in your own Google Dri
 - **Encrypted before it leaves the device:** AES-256-GCM with a fresh nonce per save.
 - **Your passcode is the key.** The data key is locked with your passcode (PBKDF2-SHA256, 600,000 rounds). The passcode is never stored or sent, so nobody else can open your data, the developer included.
 - **Encrypted on the phone:** the database is SQLCipher, and its key is protected by the Android Keystore. App Lock adds a PIN or biometrics.
-- **Only its own Drive folder:** the `drive.appdata` scope. ClayHabbit can't see any of your other files.
+- **Only its own files in Drive.** ClayHabbit can't see any of your other files.
 - **The web keeps nothing.** In the browser, your data lives in the tab's memory only and is gone when you close it.
 - **No ads, analytics or tracking.**
 
