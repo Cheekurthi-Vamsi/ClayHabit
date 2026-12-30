@@ -26,27 +26,18 @@ On your Android phone and on the web, encrypted, and kept in your own Google Dri
 > This repository is the public home of ClayHabbit: screenshots, releases and links.
 > The source code is private.
 
-## New in 1.0.2
-
-- **Draw in your notes** with a pencil, pen, brush, marker or highlighter, plus shapes (line, arrow, rectangle, circle, triangle, diamond, star), an eraser, 12 colours and 3 sizes.
-- **Tables** inside notes, with their own editor for rows, columns and alignment.
-- **8 fonts** per note: Clean, Serif, Elegant, Rounded, Mono, Handwriting, Marker and Typewriter.
-- **Text colours**, underline, strikethrough, highlight and heading sizes.
-- **Draw · Table · Font** buttons at the bottom of every note, and *Drawing* and *Table* in the Notes **+** menu.
-- A cleaner app icon.
-
-## Coming in the next version
-
-These are built and will be in the next Android release. The download above is still 1.0.2.
+## New in 1.0.4
 
 - **21 home screen widgets:** four each for tasks, notes, fitness, storage and money, and one with everything. Tick a task or add water without opening the app.
-- **Updates inside the app:** tap Download, watch the progress, and confirm on Android's own install screen. Every file is checked first.
-- **Fitness:** steps and workouts, routines with a rest timer, water, weight, sleep and goals.
+- **Fitness with Google Fit's figures:** steps, distance and calories as Google Fit shows them, or from your watch or the phone itself. Plus workouts, routines with a rest timer, water, weight, sleep and goals.
 - **Storage:** what fills your phone, mobile data by day and app, and files encrypted before they go to your own Drive.
 - **Focus profiles** that hold distracting apps during a session, and an estimated count of the Reels and Shorts you watch, with daily limits.
 - **An assistant** that works with your own OpenAI, Claude or Gemini key, and asks before it changes anything.
 - **Reading:** a library with covers, progress, reading time and bookmarks.
-- **A new look** for Home, Insights, Profile and the note editor.
+- **Updates inside the app:** tap Download, watch the progress, and confirm on Android's own install screen. Every file is checked first.
+- **A new look** for Home, Insights, Profile and the note editor, and a full security review.
+
+> **Coming from 1.0.1 or 1.0.2?** This version installs as a separate app next to the old one and starts empty. It can't open the old app's data or its Cloud copy. Keep the old app until you have copied over what you need.
 
 | Widgets, light | Widgets, dark |
 | :---: | :---: |
@@ -58,8 +49,9 @@ These are built and will be in the next Android release. The download above is s
 | --- | --- |
 | **Web app** | Open https://clay-habbit.vercel.app in any modern browser and sign in with Google. |
 | **Android** | Download the latest [**ClayHabbit.apk**](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases/latest/download/ClayHabbit.apk), open it on your phone (Android 7.0+) and allow your browser to install apps. Step-by-step guide: https://clay-habbit.vercel.app/download |
-| **Updating** | Install the new APK over the old one: your data stays. The app tells you when a new version is out (Settings → About → Check for updates). |
-| **Verify** | Each [release](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases) lists the APK's SHA-256. Versions 1.0.1 and 1.0.2 are signed with the ClayHabbit release key (certificate SHA-1 `FA:22:5F:0F:D4:4D:47:90:BF:92:9E:09:23:A7:C7:C5:38:0B:F1:E1`). |
+| **Updating** | From 1.0.4 on, the app downloads new versions itself (Settings → About → Check for updates) and your data stays. From 1.0.1 or 1.0.2, see the note above. |
+| **Google Fit** | In Fitness, tap **Connect** next to Google Fit. Then in Google Fit, open Profile → Settings and turn on **Sync Fit with Health Connect**. |
+| **Verify** | Each [release](https://github.com/Cheekurthi-Vamsi/ClayHabit/releases) lists the APK's SHA-256. From 1.0.4 on, the signing certificate's SHA-1 is `07:B3:63:E0:F5:07:A6:15:7A:EE:25:76:A2:11:D0:B9:56:73:B5:46`. Versions 1.0.1 and 1.0.2 had `FA:22:5F:0F:D4:4D:47:90:BF:92:9E:09:23:A7:C7:C5:38:0B:F1:E1`. |
 
 ## Screenshots
 
@@ -95,17 +87,23 @@ These are built and will be in the next Android release. The download above is s
 | :---: | :---: |
 | <img src="screenshots/web/download.png" alt="Download page with install steps" /> | <img src="screenshots/web/landing-cta.png" alt="Start with one small step" /> |
 
-## What's inside 1.0.2
+## What's inside 1.0.4
 
 | | |
 | --- | --- |
-| **Today** | A dashboard with a streak card, focus card, today's target, week columns, next up, tasks, habits, your latest note, the year's activity heatmap, and money and focus at a glance |
+| **Today** | A daily score, streak, focus, today's tasks and habits, what's coming up, the week, a quick note and money |
 | **Tasks** | Due dates and times, repeats, priorities, projects, goals, subtasks and reminders |
 | **Habits** | Daily or weekly habits with icons, streaks, completion rates and heatmaps |
-| **Notes** | Checklists, text colours, 8 fonts, tables and drawings, folders, papers, pins, favourites, locked notes and trash |
+| **Notes** | Cover art, a / menu, checklists, text colours, 8 fonts, tables and drawings, folders, papers, pins, locked notes and trash |
 | **Calendar and goals** | A month view with events and due tasks; goals with progress from their linked tasks |
-| **Focus** | A focus timer whose sessions count toward your stats |
+| **Focus** | Focus profiles that hold distracting apps, with timer, task or combined completion |
+| **Wellbeing** | An estimated count of the Reels and Shorts you watch, with daily limits that nudge rather than block |
+| **Fitness** | Steps from Google Fit, your watch or the phone, workouts, routines, water, weight, sleep and goals |
+| **Storage** | What fills the phone, mobile data by day and app, and encrypted files in your own Drive |
+| **Assistant** | Plans, summaries and focus sessions with your own AI key. It confirms before it changes anything and has no way to delete |
+| **Reading** | A library with covers, progress, reading time and bookmarks |
 | **Money** | Income and expenses, categories, budgets, savings plans and multi-year stats |
+| **Widgets** | 21 for the Android home screen |
 | **Stats** | Streaks, a yearly heatmap, weekly rhythm, time of day and priorities |
 | **Sync** | Phone ↔ Google Drive ↔ web. Saves about a second after each change; the other side picks it up within seconds |
 
@@ -115,6 +113,7 @@ These are built and will be in the next Android release. The download above is s
 - **Encrypted before it leaves the device:** AES-256-GCM with a fresh nonce per save.
 - **Your passcode is the key.** The data key is locked with your passcode (PBKDF2-SHA256, 600,000 rounds). The passcode is never stored or sent, so nobody else can open your data, the developer included.
 - **Encrypted on the phone:** the database is SQLCipher, and its key is protected by the Android Keystore. App Lock adds a PIN or biometrics.
+- **Health data is read only.** It is never changed, shared or used for ads, and reaches an AI provider only if you ask the assistant about it.
 - **Only its own files in Drive.** ClayHabbit can't see any of your other files.
 - **The web keeps nothing.** In the browser, your data lives in the tab's memory only and is gone when you close it.
 - **No ads, analytics or tracking.**
